@@ -54,7 +54,7 @@ PostgreSQL-тест `postgres.test.mjs` не выполняется. Он тре
 
 ## Публикация исходников
 
-Ветка feature/tilda-mcp-local содержит локальный gateway, bridge, тесты и пример профиля туннеля. Ветку нельзя развёртывать в Render. В репозитории отсутствуют закрытая база SQLite, пароли, действующий профиль туннеля и ключи. Самостоятельная установка требует создания собственных закрытых файлов и OpenAI Secure MCP Tunnel.
+Этот репозиторий содержит локальный gateway, bridge, тесты и пример профиля туннеля. Не развёртывайте его в Render: он предназначен для работы на macOS. В GitHub отсутствуют закрытая база SQLite, пароли, действующий профиль туннеля и ключи. Самостоятельная установка требует создания собственных закрытых файлов и OpenAI Secure MCP Tunnel.
 
 ## Установка из GitHub на новом MacBook
 
@@ -65,7 +65,7 @@ PostgreSQL-тест `postgres.test.mjs` не выполняется. Он тре
 Сначала скачайте ветку на новый MacBook:
 
 ~~~bash
-git clone --single-branch --branch feature/tilda-mcp-local https://github.com/DiasMazhenov/tilda-mcp-render-gateway.git tilda-mcp-local
+git clone --single-branch --branch main https://github.com/DiasMazhenov/tilda-mcp-local.git tilda-mcp-local
 cd tilda-mcp-local
 ~~~
 

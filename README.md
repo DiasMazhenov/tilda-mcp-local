@@ -4,7 +4,7 @@
 
 Локальный установщик: [scripts/install-macos.mjs](scripts/install-macos.mjs). Инструкция: [docs/TILDA_MCP_LOCAL.md](docs/TILDA_MCP_LOCAL.md).
 
-Навык для создания и редактирования вайб-блоков Tilda: [skills/tilda-vibe-block/SKILL.md](skills/tilda-vibe-block/SKILL.md).
+Навык для создания и редактирования вайб-блоков, точечных правок страниц и общих CSS-правил Tilda: [skills/tilda-vibe-block/SKILL.md](skills/tilda-vibe-block/SKILL.md).
 
 Начни с режима --plan (проверка без изменений), затем --install. Требуются отдельный Secure MCP Tunnel, официальный tunnel-client и приватный файл API-ключа. Установщик не создаёт tunnel ID в OpenAI и не затрагивает Render.
 
